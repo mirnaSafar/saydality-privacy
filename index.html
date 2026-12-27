@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>سياسة الخصوصية — صيدليتي</title>
+  <style>
+    :root {
+      --bg: #f7f4f2;
+      --card: #ffffff;
+      --text: #2b2b2b;
+      --muted: #666;
+      --accent: #8b4a5e;
+      --line: #eadfe3;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 28px 18px 64px;
+    }
+    header {
+      background: var(--card);
+      border-radius: 20px;
+      padding: 28px 24px;
+      box-shadow: 0 8px 28px rgba(0,0,0,.05);
+      border: 1px solid var(--line);
+      margin-bottom: 20px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.55rem;
+      color: var(--accent);
+    }
+    .meta { color: var(--muted); font-size: .92rem; margin: 0; }
+    section {
+      background: var(--card);
+      border-radius: 18px;
+      padding: 20px 22px;
+      margin-bottom: 14px;
+      border: 1px solid var(--line);
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.12rem;
+      color: var(--accent);
+    }
+    p, li { color: var(--text); font-size: .98rem; }
+    ul { padding-inline-start: 1.2rem; margin: 8px 0; }
+    a { color: var(--accent); }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: .85rem;
+      margin-top: 28px;
+    }
+    .en {
+      direction: ltr;
+      text-align: left;
+      font-size: .92rem;
+      color: var(--muted);
+      border-top: 1px dashed var(--line);
+      margin-top: 14px;
+      padding-top: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>سياسة الخصوصية — تطبيق صيدليتي</h1>
+      <p class="meta">آخر تحديث: 27 ديسمبر 2026</p>
+      <p class="meta">Saydality / صيدليتي — تطبيق تنظيم الأدوية وروتين العناية والتذكير بها.</p>
+    </header>
+
+    <section>
+      <h2>1) من نحن وماذا يفعل التطبيق؟</h2>
+      <p>
+        تطبيق «صيدليتي» أداة شخصية لتنظيم الأدوية والمكملات ومنتجات العناية،
+        وجدولة التذكيرات، ومتابعة المخزون والالتزام، وعرض معلومات صيدليات
+        (عند توفرها) مع إمكانية التواصل عبر واتساب أو الاتصال من جهازك.
+      </p>
+      <p>
+        التطبيق <strong>ليس بديلاً</strong> عن استشارة طبيب أو صيدلي، ولا يقدّم تشخيصاً أو وصفة طبية.
+      </p>
+    </section>
+
+    <section>
+      <h2>2) البيانات التي تُحفظ على جهازك</h2>
+      <p>تعمل أغلب وظائف التطبيق <strong>أوفلاين أولاً</strong>. قد يُحفظ محلياً على جهازك:</p>
+      <ul>
+        <li>اسم العرض (إن أدخلته)</li>
+        <li>قائمة المنتجات والجداول والكميات وسجل الإتمام</li>
+        <li>الصور التي ترفقها للمنتجات (إن وُجدت)</li>
+        <li>إعدادات اللغة والمظهر والإشعارات</li>
+        <li>البلد/المدينة المختارة والمدن التي تضيفها يدوياً</li>
+        <li>معرّف تثبيت تقني بسيط (install id) لربط بعض الأحداث التشغيلية على نفس الجهاز</li>
+      </ul>
+      <p>لا نطلب إنشاء حساب للبدء باستخدام الوظائف الأساسية.</p>
+    </section>
+
+    <section>
+      <h2>3) البيانات التي قد تُرسل عبر الإنترنت</h2>
+      <p>عند توفر الاتصال، قد يستخدم التطبيق الشبكة من أجل:</p>
+      <ul>
+        <li><strong>تحديث قوائم الصيدليات والمناوبات</strong> من خادم مُستضاف (مثل Supabase) أو ملف بيانات عام.</li>
+        <li><strong>فتح روابط خارجية</strong> مثل واتساب أو الاتصال الهاتفي أو الخرائط — عبر تطبيقات النظام لديك.</li>
+        <li><strong>البحث عن منتج بالباركود</strong> (إن استخدمتِ الماسح): قد يُرسل رمز المنتج فقط إلى خدمة بحث عامة عن المنتجات لإظهار اسم/تفاصيل تقريبية.</li>
+        <li><strong>سجل تشغيلي محدود لنقرات الصيدليات</strong> (مثل الضغط على واتساب أو اتصال من داخل التطبيق): يُرسل عادةً معرّف الصيدلية، ومصدر الشاشة (طلب سريع / مناوبة)، ومعرّف التثبيت، ووقت تقريبي — لتحسين الخدمة ومعرفة الصيدليات الأكثر استخداماً، <strong>وليس لبيع بياناتك</strong>.</li>
+        <li><strong>روابط التحميل المرتبطة بصيدلية (إحالة)</strong> إن فتحتِ رابطاً فيه رمز صيدلية: قد تُسجَّل نقرة على صفحة الهبوط، وقد يُحفظ الرمز محلياً بعد التثبيت لأغراض إحصائية للشراكة.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4) التتبع والتحليل — هل نفعله؟</h2>
+      <p>
+        نعم، بشكل <strong>محدود وتشغيلي</strong> فقط، وليس إعلانات سلوكية:
+      </p>
+      <ul>
+        <li>لا نستخدم شبكات إعلان لتتبعك عبر تطبيقات أخرى.</li>
+        <li>لا نبيع قوائم أدويتك أو اسمك لطرف ثالث لأغراض تسويق.</li>
+        <li>ما يُسجَّل من نقرات الصيدليات/الإحالة يهدف لقياس اهتمام المستخدمين بالصيدليات الشريكة وتحسين التغطية المحلية.</li>
+        <li>إن أوقفنا هذه السجلات لاحقاً أو غيّرنا موفّر الاستضافة، سنحدّث هذه الصفحة.</li>
+      </ul>
+      <div class="en">
+        <strong>Analytics (limited):</strong> We may log pharmacy contact taps and install-referral codes
+        for operational partnership metrics. We do not sell your medication list or run cross-app ad tracking.
+      </div>
+    </section>
+
+    <section>
+      <h2>5) الأذونات على أندرويد</h2>
+      <ul>
+        <li><strong>الإشعارات / المنبّه:</strong> لتذكير الجرعات والمهام.</li>
+        <li><strong>الكاميرا:</strong> فقط عند استخدام مسح الباركود أو التقاط صورة منتج.</li>
+        <li><strong>التخزين/الوسائط:</strong> لحفظ صور المنتجات التي تختارينها.</li>
+        <li><strong>الإنترنت:</strong> لتحديث الصيدليات والميزات الاختيارية أعلاه.</li>
+      </ul>
+      <p>يمكنك رفض بعض الأذونات؛ قد تتوقف الميزة المرتبطة بها فقط.</p>
+    </section>
+
+    <section>
+      <h2>6) الاحتفاظ والحذف</h2>
+      <ul>
+        <li>البيانات المحلية تبقى على جهازك حتى تحذفي التطبيق أو تمسحي بيانات التطبيق من إعدادات النظام، أو تستخدمي أي خيار مسح داخل التطبيق إن وُجد.</li>
+        <li>السجلات التشغيلية على الخادم تُحتفظ بها للمدة اللازمة لتحسين الخدمة ثم تُحذف أو تُجمَّع بشكل لا يتعرّف على شخصك.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7) الأطفال</h2>
+      <p>التطبيق غير موجّه كجمهور أساسي لمن هم دون 13 عاماً.</p>
+    </section>
+
+    <section>
+      <h2>8) التغييرات على هذه السياسة</h2>
+      <p>قد نحدّث هذه الصفحة عند إضافة ميزات جديدة. تاريخ «آخر تحديث» أعلاه يعكس آخر مراجعة.</p>
+    </section>
+
+    <section>
+      <h2>9) التواصل</h2>
+      <p>
+        للاستفسار عن الخصوصية أو طلب توضيح حول البيانات المرتبطة بالخادم:<br />
+        البريد: <a href="mailto:saydality.support@gmail.com">saydality.support@gmail.com</a>
+      </p>
+      <p class="meta">المطوّرة: Saydality — تطبيق صيدليتي (Saydality)</p>
+    </section>
+
+    <footer>
+      صيدليتي · Saydality · للاستخدام الشخصي والتنظيم فقط
+    </footer>
+  </div>
+</body>
+</html>
