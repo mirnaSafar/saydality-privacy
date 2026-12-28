@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
+
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -13,7 +14,11 @@
       --accent: #8b4a5e;
       --line: #eadfe3;
     }
-    * { box-sizing: border-box; }
+
+    * {
+      box-sizing: border-box;
+    }
+
     body {
       margin: 0;
       font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
@@ -21,25 +26,34 @@
       color: var(--text);
       line-height: 1.75;
     }
+
     .wrap {
       max-width: 720px;
       margin: 0 auto;
       padding: 28px 18px 64px;
     }
+
     header {
       background: var(--card);
       border-radius: 20px;
       padding: 28px 24px;
-      box-shadow: 0 8px 28px rgba(0,0,0,.05);
+      box-shadow: 0 8px 28px rgba(0, 0, 0, .05);
       border: 1px solid var(--line);
       margin-bottom: 20px;
     }
+
     h1 {
       margin: 0 0 8px;
       font-size: 1.55rem;
       color: var(--accent);
     }
-    .meta { color: var(--muted); font-size: .92rem; margin: 0; }
+
+    .meta {
+      color: var(--muted);
+      font-size: .92rem;
+      margin: 0;
+    }
+
     section {
       background: var(--card);
       border-radius: 18px;
@@ -47,20 +61,35 @@
       margin-bottom: 14px;
       border: 1px solid var(--line);
     }
+
     h2 {
       margin: 0 0 10px;
       font-size: 1.12rem;
       color: var(--accent);
     }
-    p, li { color: var(--text); font-size: .98rem; }
-    ul { padding-inline-start: 1.2rem; margin: 8px 0; }
-    a { color: var(--accent); }
+
+    p,
+    li {
+      color: var(--text);
+      font-size: .98rem;
+    }
+
+    ul {
+      padding-inline-start: 1.2rem;
+      margin: 8px 0;
+    }
+
+    a {
+      color: var(--accent);
+    }
+
     footer {
       text-align: center;
       color: var(--muted);
       font-size: .85rem;
       margin-top: 28px;
     }
+
     .en {
       direction: ltr;
       text-align: left;
@@ -72,6 +101,7 @@
     }
   </style>
 </head>
+
 <body>
   <div class="wrap">
     <header>
@@ -111,10 +141,15 @@
       <p>عند توفر الاتصال، قد يستخدم التطبيق الشبكة من أجل:</p>
       <ul>
         <li><strong>تحديث قوائم الصيدليات والمناوبات</strong> من خادم مُستضاف (مثل Supabase) أو ملف بيانات عام.</li>
-        <li><strong>فتح روابط خارجية</strong> مثل واتساب أو الاتصال الهاتفي أو الخرائط — عبر تطبيقات النظام على الجهاز.</li>
-        <li><strong>البحث عن منتج بالباركود</strong> (عند استخدام الماسح): قد يُرسل رمز المنتج فقط إلى خدمة بحث عامة عن المنتجات لإظهار اسم أو تفاصيل تقريبية.</li>
-        <li><strong>سجل تشغيلي محدود لنقرات الصيدليات</strong> (مثل الضغط على واتساب أو اتصال من داخل التطبيق): يُرسل عادةً معرّف الصيدلية، ومصدر الشاشة (طلب سريع / مناوبة)، ومعرّف التثبيت، ووقت تقريبي — لتحسين الخدمة ومعرفة الصيدليات الأكثر استخداماً، <strong>وليس لبيع بيانات المستخدم</strong>.</li>
-        <li><strong>روابط التحميل المرتبطة بصيدلية (إحالة)</strong> عند فتح رابط يحتوي على رمز صيدلية: قد تُسجَّل نقرة على صفحة الهبوط، وقد يُحفظ الرمز محلياً بعد التثبيت لأغراض إحصائية للشراكة.</li>
+        <li><strong>فتح روابط خارجية</strong> مثل واتساب أو الاتصال الهاتفي أو الخرائط — عبر تطبيقات النظام على الجهاز.
+        </li>
+        <li><strong>البحث عن منتج بالباركود</strong> (عند استخدام الماسح): قد يُرسل رمز المنتج فقط إلى خدمة بحث عامة عن
+          المنتجات لإظهار اسم أو تفاصيل تقريبية.</li>
+        <li><strong>سجل تشغيلي محدود لنقرات الصيدليات</strong> (مثل الضغط على واتساب أو اتصال من داخل التطبيق): يُرسل
+          عادةً معرّف الصيدلية، ومصدر الشاشة (طلب سريع / مناوبة)، ومعرّف التثبيت، ووقت تقريبي — لتحسين الخدمة ومعرفة
+          الصيدليات الأكثر استخداماً، <strong>وليس لبيع بيانات المستخدم</strong>.</li>
+        <li><strong>روابط التحميل المرتبطة بصيدلية (إحالة)</strong> عند فتح رابط يحتوي على رمز صيدلية: قد تُسجَّل نقرة
+          على صفحة الهبوط، وقد يُحفظ الرمز محلياً بعد التثبيت لأغراض إحصائية للشراكة.</li>
       </ul>
     </section>
 
@@ -149,8 +184,10 @@
     <section>
       <h2>6) الاحتفاظ والحذف</h2>
       <ul>
-        <li>تبقى البيانات المحلية على الجهاز حتى حذف التطبيق أو مسح بيانات التطبيق من إعدادات النظام، أو استخدام خيار المسح داخل التطبيق إن وُجد.</li>
-        <li>تُحتفظ السجلات التشغيلية على الخادم للمدة اللازمة لتحسين الخدمة، ثم تُحذف أو تُجمَّع بشكل لا يتعرّف على شخص المستخدم.</li>
+        <li>تبقى البيانات المحلية على الجهاز حتى حذف التطبيق أو مسح بيانات التطبيق من إعدادات النظام، أو استخدام خيار
+          المسح داخل التطبيق إن وُجد.</li>
+        <li>تُحتفظ السجلات التشغيلية على الخادم للمدة اللازمة لتحسين الخدمة، ثم تُحذف أو تُجمَّع بشكل لا يتعرّف على شخص
+          المستخدم.</li>
       </ul>
     </section>
 
@@ -170,7 +207,7 @@
         للاستفسار عن الخصوصية أو طلب توضيح حول البيانات المرتبطة بالخادم:<br />
         البريد: <a href="mailto:saydality.support@gmail.com">saydality.support@gmail.com</a>
       </p>
-      <p class="meta">المطوّر: Mirna Safar — تطبيق صيدليتي (Saydality)</p>
+      <p class="meta">المطوّر: Saydality — تطبيق صيدليتي (Saydality)</p>
     </section>
 
     <footer>
@@ -178,4 +215,5 @@
     </footer>
   </div>
 </body>
+
 </html>
